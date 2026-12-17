@@ -3,6 +3,13 @@
 **End-to-end analytics on real PSU procurement data**: Generated a policy-audited, brand-designed Power BI dashboard from raw data. Built on 459 actual purchase orders
 and 71 bank guarantee records from GAIL (India) Ltd., anonymized for public release.
 
+## Dashboard
+
+<img width="2006" height="1142" alt="image" src="https://github.com/user-attachments/assets/71753fb8-a20b-4e0e-a6de-14e4ff4f316a" />
+<img width="2012" height="1138" alt="image" src="https://github.com/user-attachments/assets/805b0735-dc58-4857-b020-1b4b3e8a4a3e" />
+<img width="2008" height="1128" alt="image" src="https://github.com/user-attachments/assets/b46d8dfc-b1b3-43c0-83b6-4adb0f836cdf" />
+
+
 ## Key Findings
 
 | Finding | Number |
